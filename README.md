@@ -15,18 +15,6 @@ npm run preview    # serve dist/ locally
 
 Node 20 or newer.
 
-## Edit the content
-
-Every fact on the site lives in **`src/data/profile.ts`**: headline, stats, services, projects, experience, skills, credentials and links. Change it there and the whole site updates. Your résumé PDF is served from `public/Nihal_Yadav_Resume_2026.pdf`; replace that file to update it.
-
-## Before you deploy: two settings
-
-1. **Contact form.** Sign up free at formspree.io, create a form, and copy its endpoint (`https://formspree.io/f/xxxxxxx`). Set it as `VITE_FORM_ENDPOINT` in Vercel → Project → Settings → Environment Variables (or in a local `.env`, see `.env.example`). Without it, the form falls back to opening the visitor's email app.
-2. **Rates.** In `src/data/profile.ts`, fill `price` on each item in `engagements` (e.g. `"$30"` with unit `"/hr"`). Empty prices show "Quoted on scope".
-
-Testimonials: add real quotes to `testimonials` in `src/data/profile.ts` and a "What people I've worked with say" section appears after the projects. It stays hidden while the list is empty.
-
-Link previews (`public/og.png`) need your site's full address. On Vercel it's picked up automatically from your production domain; elsewhere set `SITE_URL=https://your-domain.com` as a build environment variable.
 
 ## Deploy (free)
 
